@@ -31,3 +31,6 @@ browser-profiles/
 
 # Local tool caches
 .pi-lens/
+
+# Pi memory scratch
+.codex/memory/journal.jsonl
